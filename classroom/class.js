@@ -1,1 +1,1 @@
-x = "Obi is a boy"
+x = "Ada is a girl"
